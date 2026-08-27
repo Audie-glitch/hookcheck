@@ -1,0 +1,70 @@
+:root {
+  --ink: #1b1a17;
+  --paper: #f3eee4;
+  --card: #fffaf2;
+  --card-hover: #f7f1e6;
+  --rule: #d8cfc0;
+  --muted: #6b6458;
+  --fade: #3f3a33;
+  --hook: #c45c26;
+  --hook-deep: #9a3f16;
+  --hook-ring: rgba(196, 92, 38, 0.22);
+  --check: #2f6f4e;
+  --yes: #2f6f4e;
+  --yes-bg: #e3f0e7;
+  --no: #9b2c2c;
+  --no-bg: #f8e6e4;
+  --ok: #3d5a80;
+  --ok-bg: #e4ebf3;
+  --skip: #6b6458;
+  --skip-bg: #efeae2;
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  font-family: 'Source Serif 4', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ink);
+  background-color: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f3eee4;
+    --paper: #161412;
+    --card: #221f1b;
+    --card-hover: #2b2722;
+    --rule: #3d3830;
+    --muted: #a39988;
+    --fade: #d5cbb8;
+    --hook: #e08a4f;
+    --hook-deep: #f0b27a;
+    --hook-ring: rgba(224, 138, 79, 0.28);
+    --check: #7dcea0;
+    --yes: #7dcea0;
+    --yes-bg: #1d3228;
+    --no: #e8a0a0;
+    --no-bg: #3a2220;
+    --ok: #9eb6d4;
+    --ok-bg: #1d2836;
+    --skip: #c4b8a4;
+    --skip-bg: #2a261f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root { min-height: 100vh; }
+
+button, input, textarea, select {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+}

@@ -1,0 +1,326 @@
+.app {
+  min-height: 100vh;
+  padding: 1.4rem 1.2rem 3rem;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.mark {
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+}
+
+.wordmark {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+.wordmark em {
+  font-style: normal;
+  color: var(--check);
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
+.pill {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--rule);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 0.22rem 0.62rem;
+}
+
+.tagline {
+  color: var(--muted);
+  margin: 0 0 1.2rem;
+  font-size: 1.05rem;
+}
+
+.blurb {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin: -0.55rem 0 1.25rem;
+  max-width: 46rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.15rem;
+}
+
+@media (min-width: 960px) {
+  .layout {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: start;
+  }
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 1rem 1.05rem 1.15rem;
+}
+
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.panel-title {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  margin-bottom: 0.7rem;
+}
+
+.field label {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: var(--fade);
+}
+
+.hint {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+input, textarea, select {
+  width: 100%;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0.48rem 0.6rem;
+  font-size: 0.92rem;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid var(--hook-ring);
+  border-color: var(--hook);
+}
+
+textarea { resize: vertical; min-height: 3.2rem; }
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+}
+
+@media (min-width: 560px) {
+  .row2 { grid-template-columns: 1fr 1fr; }
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover { background: var(--card-hover); }
+
+.btn-primary {
+  background: var(--hook);
+  border-color: var(--hook);
+  color: #fffaf2;
+}
+
+.btn-primary:hover { background: var(--hook-deep); }
+
+.btn-ghost { background: transparent; }
+
+.btn-warn {
+  background: var(--no-bg);
+  border-color: var(--no);
+  color: var(--no);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.result {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.32rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.result.on-delivered-200,
+.badge.delivered-200 { background: var(--ok-bg); color: var(--ok); border-color: transparent; }
+
+.result.on-outcome-yes,
+.badge.outcome-yes { background: var(--yes-bg); color: var(--yes); border-color: transparent; }
+
+.result.on-outcome-no,
+.badge.outcome-no { background: var(--no-bg); color: var(--no); border-color: transparent; }
+
+.result.on-skipped,
+.badge.skipped { background: var(--skip-bg); color: var(--skip); border-color: transparent; }
+
+.badge {
+  display: inline-block;
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border-radius: 999px;
+  padding: 0.16rem 0.5rem;
+}
+
+.hook-list, .check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.hook-card, .check-card {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  background: var(--paper);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.hook-card:hover, .check-card:hover { background: var(--card-hover); }
+
+.hook-card.selected {
+  border-color: var(--hook);
+  box-shadow: 0 0 0 3px var(--hook-ring);
+}
+
+.hook-top, .check-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.6rem;
+}
+
+.hook-name {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 0;
+}
+
+.hook-expect, .hook-idemp, .check-note, .hook-url {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.82rem;
+  color: var(--fade);
+  margin: 0.28rem 0 0;
+}
+
+.hook-url, .mono {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+.hook-actions, .check-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+}
+
+.check-when {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+.empty {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0.2rem 0;
+}
+
+.ping-box {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.8rem;
+  margin-top: 0.4rem;
+  color: var(--fade);
+}
+
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--fade);
+}
+
+.switch input { width: auto; }

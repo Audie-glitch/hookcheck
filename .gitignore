@@ -1,0 +1,12 @@
+logs
+*.log
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env
+
+dist-pages
+tokens
+.wrangler
